@@ -1,4 +1,5 @@
 "use client";
+import { ArrowUpRight } from "./icons";
 import Link from "next/link";
 import LineSidebar from "./react-bits/LineSidebar/LineSidebar";
 import { useExperienceMotion } from "./experience/motion-preferences";
@@ -14,6 +15,12 @@ export function FooterLineList({
     <LineSidebar
       items={items.map((x) => x[0])}
       hrefs={items.map((x) => x[1])}
+      renderLabel={(label, index) => (
+        <>
+          {label}
+          {items[index][1].startsWith("https://") && <> <ArrowUpRight /></>}
+        </>
+      )}
       linkComponent={Link}
       ariaLabel={label}
       accentColor="#c5dbff"

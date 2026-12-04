@@ -77,7 +77,7 @@ export function ArrowRight(p: IconProps) {
 }
 export function ArrowUpRight(p: IconProps) {
   return (
-    <svg {...base} {...p}>
+    <svg {...base} aria-hidden="true" focusable="false" {...p} className={`site-arrow ${p.className ?? ""}`}>
       <path d="M7 17 17 7M8 7h9v9" />
     </svg>
   );
@@ -128,7 +128,7 @@ export function ChevronDown(p: IconProps) {
 }
 export function ArrowUp(p: IconProps) {
   return (
-    <svg {...base} {...p}>
+    <svg {...base} aria-hidden="true" focusable="false" {...p} className={`site-arrow ${p.className ?? ""}`}>
       <path d="M12 19V5M6 11l6-6 6 6" />
     </svg>
   );
@@ -194,3 +194,11 @@ export const serviceIcons = {
   wrench: Wrench,
   book: Book,
 } as const;
+
+export function ArrowDown(p: IconProps) {
+  return (
+    <svg {...base} aria-hidden="true" focusable="false" {...p} className={`site-arrow ${p.className ?? ""}`}>
+      <path d="M12 5v14M6 13l6 6 6-6" />
+    </svg>
+  );
+}

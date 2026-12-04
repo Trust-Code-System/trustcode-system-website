@@ -204,7 +204,7 @@ export function Select({
           {selected ? selected.label : placeholder}
         </span>
         <ChevronDown
-          className={`h-4 w-4 shrink-0 text-slate transition-transform ${
+          className={`h-4 w-4 shrink-0 text-blueprint transition-transform ${
             open ? "rotate-180" : ""
           }`}
         />

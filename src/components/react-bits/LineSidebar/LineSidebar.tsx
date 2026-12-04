@@ -2,7 +2,7 @@
 // React Bits upstream source. See THIRD_PARTY_NOTICES.md.
 'use client';
 
-import { useRef, useState, useCallback, useEffect, type CSSProperties, type ElementType } from 'react';
+import { useRef, useState, useCallback, useEffect, type CSSProperties, type ElementType, type ReactNode } from 'react';
 import './LineSidebar.css';
 
 type Falloff = 'linear' | 'smooth' | 'sharp';
@@ -12,6 +12,7 @@ export interface LineSidebarProps {
   linkComponent?: ElementType;
   ariaLabel?: string;
   items?: string[];
+  renderLabel?: (label: string, index: number) => ReactNode;
   accentColor?: string;
   textColor?: string;
   markerColor?: string;
@@ -59,6 +60,7 @@ const LineSidebar = ({
   linkComponent: LinkComponent = 'a',
   ariaLabel = 'Footer navigation',
   items = DEFAULT_ITEMS,
+  renderLabel,
   accentColor = '#A855F7',
   textColor = '#c4c4c4',
   markerColor = '#6c6c6c',
@@ -215,7 +217,7 @@ const LineSidebar = ({
             {showMarker && <span className="line-sidebar__marker" aria-hidden="true" />}
             <span className="line-sidebar__label">
               {showIndex && <span className="line-sidebar__index">{String(index + 1).padStart(2, '0')}</span>}
-              <span className="line-sidebar__text">{label}</span>
+              <span className="line-sidebar__text">{renderLabel ? renderLabel(label, index) : label}</span>
             </span>
             </LinkComponent>
           </li>

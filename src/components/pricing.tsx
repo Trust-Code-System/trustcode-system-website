@@ -1,3 +1,4 @@
+import { ArrowUpRight } from "@/components/icons";
 import {
   pricing,
   addOns,
@@ -59,7 +60,7 @@ export function PricingSection() {
                         variant="quiet"
                         className="mt-5"
                       >
-                        Get a quote <span aria-hidden>↗</span>
+                        Get a quote <span aria-hidden><ArrowUpRight /></span>
                       </StarLink>
                     </article>
                   ))}

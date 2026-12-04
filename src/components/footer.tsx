@@ -1,3 +1,4 @@
+import { ArrowUp } from "./icons";
 import { FooterLineList } from "./footer-line-list";
 import { ReplayEntrance } from "./experience/site-curtain";
 import { Logo } from "./logo";
@@ -26,9 +27,9 @@ const footerLinks = [
     title: "SAY HELLO",
     items: [
       [site.email, `mailto:${site.email}`],
-      ["GitHub ↗", social.github],
-      ["LinkedIn ↗", social.linkedin],
-      ["WhatsApp ↗", site.whatsapp],
+      ["GitHub", social.github],
+      ["LinkedIn", social.linkedin],
+      ["WhatsApp", site.whatsapp],
     ],
   },
 ];
@@ -64,7 +65,7 @@ export function Footer() {
           <span>THOUGHTFULLY DESIGNED. DEPENDABLY ENGINEERED.</span>
           <ReplayEntrance />
           <AnalyticsSettingsButton />
-          <a href="#main">BACK TO TOP ↑</a>
+          <a href="#main">BACK TO TOP <ArrowUp /></a>
         </div>
       </div>
     </footer>

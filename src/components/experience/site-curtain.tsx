@@ -1,4 +1,5 @@
 "use client";
+import { ArrowUpRight } from "@/components/icons";
 import Image from "next/image";
 import { useCallback, useEffect, useLayoutEffect, useState } from "react";
 import { useExperienceMotion } from "./motion-preferences";
@@ -111,7 +112,7 @@ export function SiteCurtain() {
         <div className="curtain-flash" />
       </div>
       <button className="curtain-skip" data-phase={opening ? "opening" : "holding"} style={timing} type="button" onClick={close}>
-        Skip entrance ↗
+        Skip entrance <ArrowUpRight />
       </button>
       <noscript>
         <style>{".site-curtain,.curtain-skip{display:none!important}"}</style>
@@ -129,7 +130,7 @@ export function ReplayEntrance() {
       title={enabled ? undefined : "Enable Motion to replay the entrance"}
       onClick={() => window.dispatchEvent(new Event(REPLAY))}
     >
-      REPLAY ENTRANCE ↗
+      REPLAY ENTRANCE <ArrowUpRight />
     </button>
   );
 }

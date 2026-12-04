@@ -1,3 +1,4 @@
+import { ArrowUpRight } from "@/components/icons";
 import { projects } from "@/content/portfolio";
 import { ProjectCard } from "../project-card";
 import { StarLink } from "../star-link";
@@ -29,7 +30,7 @@ export function ProjectShowcase({
         <div className="portfolio-space-footer">
           <span>Explore each website and its interface.</span>
           <StarLink href="/estimate" variant="quiet">
-            Start a project ↗
+            Start a project <ArrowUpRight />
           </StarLink>
         </div>
       </div>

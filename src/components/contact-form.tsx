@@ -1,5 +1,6 @@
 "use client";
 
+import { ArrowUpRight } from "@/components/icons";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import {
@@ -491,7 +492,7 @@ export function ContactForm() {
           className="mt-3 inline-block text-[0.85rem] text-blueprint"
           href="/services#pricing"
         >
-          See all prices ↗
+          See all prices <ArrowUpRight />
         </Link>
       </div>
       <div className="grid gap-5">
@@ -735,7 +736,7 @@ export function ContactForm() {
               onClick={() => goStep(briefStep + 1)}
             >
               {briefStep === 2 ? "Continue to details" : "Continue"}{" "}
-              <span aria-hidden>↗</span>
+              <span aria-hidden><ArrowUpRight /></span>
             </SpecularButton>
           )}
         </div>

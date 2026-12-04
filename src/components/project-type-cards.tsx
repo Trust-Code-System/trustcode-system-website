@@ -1,4 +1,5 @@
 "use client";
+import { ArrowUpRight } from "@/components/icons";
 import Link from "next/link";
 import { useState } from "react";
 import { projectTypes, homepageProjectTypes } from "@/content/estimator";
@@ -31,7 +32,7 @@ export function ProjectTypeCards({
       <>
         <span className="flex justify-between gap-3 font-medium">
           {label}
-          <span aria-hidden>↗</span>
+          <span aria-hidden><ArrowUpRight /></span>
         </span>
         <span className="mt-2 block text-[0.85rem] leading-relaxed text-slate">
           {type.blurb}

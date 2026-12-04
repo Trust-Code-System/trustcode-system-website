@@ -1,4 +1,5 @@
 "use client";
+import { ArrowUpRight } from "@/components/icons";
 import { useEffect, useRef, useState } from "react";
 import { StarLink } from "../star-link";
 import { BookingLink } from "../booking-link";
@@ -79,7 +80,7 @@ export function ExpertiseExplorer() {
             setDetails(false);
           }}
         >
-          Also available: training & mentorship ↗
+          Also available: training & mentorship <ArrowUpRight />
         </button>
       </div>
       <div
@@ -134,7 +135,7 @@ export function ExpertiseExplorer() {
         </SoftDisclosure>
         <div className="expertise-detail-actions">
           <StarLink href={plannerHref(service.slug)} className="button-solid">
-            Start a project ↗
+            Start a project <ArrowUpRight />
           </StarLink>
           <BookingLink />
         </div>

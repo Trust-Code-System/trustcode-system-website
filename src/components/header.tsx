@@ -1,4 +1,5 @@
 "use client";
+import { ArrowUpRight } from "@/components/icons";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -153,7 +154,7 @@ export function Header() {
           {motionControl()}
           <Magnet disabled={!enabled} maxOffset={5}>
             <StarLink className="header-cta" href="/estimate">
-              Start a project <span aria-hidden>↗</span>
+              Start a project <span aria-hidden><ArrowUpRight /></span>
             </StarLink>
           </Magnet>
         </div>
@@ -164,7 +165,7 @@ export function Header() {
           logoAlt="TrustCode System home"
           logoHref="/"
           items={cards}
-          cta={{ label: "Start a project ↗", href: "/estimate" }}
+          cta={{ label: <>Start a project <ArrowUpRight /></>, href: "/estimate" }}
           theme="dark"
           surface="solid"
           openOn="click"
