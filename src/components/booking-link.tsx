@@ -1,3 +1,4 @@
+import { ArrowUpRight } from "@/components/icons";
 import { sales } from "@/content/sales";
 import { StarLink } from "./star-link";
 export function BookingLink({
@@ -14,7 +15,7 @@ export function BookingLink({
       variant="quiet"
       className={className}
     >
-      {sales.bookingLabel} <span aria-hidden>↗</span>
+      {sales.bookingLabel} <span aria-hidden><ArrowUpRight /></span>
     </StarLink>
   );
 }

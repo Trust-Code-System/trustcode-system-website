@@ -1,3 +1,4 @@
+import { ArrowUpRight } from "@/components/icons";
 import Image from "next/image";
 import Link from "next/link";
 import { BookingLink } from "@/components/booking-link";
@@ -149,7 +150,7 @@ export function ServiceDetail({ page }: { page: ServicePage }) {
               <figure className="service-hero-proof">
                 <div className="service-proof-topline">
                   <span>{ui.heroProof}</span>
-                  <span aria-hidden>↗</span>
+                  <span aria-hidden><ArrowUpRight /></span>
                 </div>
                 <Link
                   href={`/work/${heroProject.slug}`}
@@ -216,7 +217,7 @@ export function ServiceDetail({ page }: { page: ServicePage }) {
             <ul className="service-scope-list">
               {page.scope.map((item) => (
                 <li key={item}>
-                  <span aria-hidden>↗</span>
+                  <span aria-hidden><ArrowUpRight /></span>
                   {item}
                 </li>
               ))}

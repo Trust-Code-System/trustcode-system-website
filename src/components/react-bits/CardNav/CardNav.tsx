@@ -33,7 +33,7 @@ export interface CardNavItem {
 }
 
 export interface CardNavCta {
-  label: string;
+  label: ReactNode;
   href?: string;
   onClick?: (event: ReactMouseEvent<HTMLElement>) => void;
 }

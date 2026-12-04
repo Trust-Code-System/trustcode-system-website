@@ -1033,9 +1033,13 @@ a {
   padding-top: 20px;
 }
 .service-expanded li:before {
-  content: "↗";
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
   margin-right: 10px;
-  color: #789ada;
+  background-color: var(--blueprint);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 17 17 7M8 7h9v9' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 .service-expanded a {
   display: inline-flex;

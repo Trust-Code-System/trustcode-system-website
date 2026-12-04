@@ -1,4 +1,5 @@
 "use client";
+import { ArrowUpRight, ArrowDown } from "@/components/icons";
 import Link from "next/link";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { redesign } from "@/content/redesign";
@@ -81,7 +82,7 @@ export function HomeExperience() {
           <i />
           <i />
           <i />
-          <span className="orbit-core">↗</span>
+          <span className="orbit-core"><ArrowUpRight /></span>
         </div>
         <div className="experience-container hero-content">
           <h1
@@ -120,12 +121,12 @@ export function HomeExperience() {
             <div className="hero-links">
               <Magnet disabled={!enabled} maxOffset={7}>
                 <StarLink className="button-solid" href="/estimate">
-                  Start a project <span aria-hidden>↗</span>
+                  Start a project <span aria-hidden><ArrowUpRight /></span>
                 </StarLink>
               </Magnet>
               <BookingLink />
               <Link className="text-action" href="#selected-work">
-                Explore our work <span aria-hidden>↓</span>
+                Explore our work <span aria-hidden><ArrowDown /></span>
               </Link>
             </div>
           </div>
@@ -137,7 +138,7 @@ export function HomeExperience() {
               aria-label="Scroll to discover"
               className="scroll-disc"
             >
-              ↓
+              <ArrowDown />
             </a>
           </div>
         </div>
@@ -169,7 +170,7 @@ export function HomeExperience() {
             {formatFrom(priceFor("app-platform")!.ngn!, true)}
           </p>
           <Link className="text-action" href="/services#pricing">
-            See all prices ↗
+            See all prices <ArrowUpRight />
           </Link>
         </div>
         <p className="mt-3 text-[0.78rem] leading-relaxed text-slate">
@@ -225,7 +226,7 @@ export function HomeExperience() {
         <div className="section-title-row">
           <MotionTitle text={redesign.serviceTitle} className="experience-h2" />
           <Link href="/services" className="text-action">
-            Explore our expertise ↗
+            Explore our expertise <ArrowUpRight />
           </Link>
         </div>
         <div className="expertise-grid">
@@ -273,7 +274,7 @@ export function HomeExperience() {
                     <li key={x}>{x}</li>
                   ))}
                 </ul>
-                <Link href={`/services#${s.id}`}>Explore this service ↗</Link>
+                <Link href={`/services#${s.id}`}>Explore this service <ArrowUpRight /></Link>
               </SoftDisclosure>
             </SpotlightCard>
           ))}
@@ -283,7 +284,7 @@ export function HomeExperience() {
         <div className="experience-container">
           <div className="section-index">
             <span>04 / THE WAY WE WORK</span>
-            <Link href="/process">INSIDE THE PROCESS ↗</Link>
+            <Link href="/process">INSIDE THE PROCESS <ArrowUpRight /></Link>
           </div>
           <div className="process-layout">
             <div>
@@ -337,7 +338,7 @@ export function HomeExperience() {
       <section className="studio-section experience-container">
         <div className="section-index">
           <span>05 / THE PEOPLE BEHIND THE SYSTEM</span>
-          <Link href="/about">MEET THE STUDIO ↗</Link>
+          <Link href="/about">MEET THE STUDIO <ArrowUpRight /></Link>
         </div>
         <div className="section-title-row">
           <MotionTitle text={redesign.teamTitle} className="experience-h2" />
@@ -372,7 +373,7 @@ export function HomeExperience() {
           <p className="section-copy">{redesign.ctaIntro}</p>
           <Magnet disabled={!enabled} maxOffset={8}>
             <StarLink href="/estimate" className="button-solid">
-              Start a project <span aria-hidden>↗</span>
+              Start a project <span aria-hidden><ArrowUpRight /></span>
             </StarLink>
           </Magnet>
           <BookingLink className="button-solid mt-4" />
