@@ -16,7 +16,7 @@ is context for any AI/dev session so the basics never need re-asking.
 - **Name:** TrustCode System Limited (short: "TrustCode System")
 - **Tagline:** "Software you can stake your business on."
 - **What they do:** full-stack product engineering, cloud/DevOps, AI integration,
-  cybersecurity/SOC, IT support, training. 15+ live products across fintech,
+  cybersecurity/SOC, IT support, training. live products across fintech,
   edtech, e-commerce, HR tech, and Web3.
 - **Locations:** Lagos, Nigeria · London, UK · remote worldwide.
 - **Team (4 co-founders):**
