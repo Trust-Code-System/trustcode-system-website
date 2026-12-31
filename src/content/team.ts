@@ -157,14 +157,14 @@ export const team: Founder[] = [
     flag: "🇳🇬",
     image: "/team/abass-ibrahim.jpg",
     oneLiner:
-      "20+ live products and counting. Design in Figma, ship to production.",
+      "Design in Figma, ship to production.",
     bio: [
-      "Self-taught full-stack developer with 3+ years and 20+ live production products. Concurrent IT Officer/Assistant across two oil & gas companies (Metropole Petroleum, Bono Energy Group), wired for uptime and calm execution.",
+      "Self-taught full-stack developer with 3+ years of production work. Concurrent IT Officer/Assistant across two oil & gas companies (Metropole Petroleum, Bono Energy Group), wired for uptime and calm execution.",
       "Founder of a 500+ member crypto trading and Web3 education community. B.Sc. Educational Management, University of Ilorin.",
       "Live products include The Thesis Desk, Helping Tribe Academy, Wearables Atelier, PetroBrain, Aureo, Atlas HR, and AirtimeVault. Writes on Hashnode (@ghost69) and Medium (@Ghost69).",
     ],
     highlights: [
-      "20+ live production products shipped",
+      "Design to production, end to end",
       "Enterprise IT operations across two oil & gas companies",
       "Founder of a 500+ member Web3 education community",
     ],
@@ -191,7 +191,7 @@ export const team: Founder[] = [
     pillar: {
       title: "Delivery discipline",
       proof:
-        "20+ live products shipped while keeping enterprise IT running. The habit of finishing and keeping things up is built in.",
+        "Live products shipped while keeping enterprise IT running. The habit of finishing and keeping things up is built in.",
     },
   },
 ];
